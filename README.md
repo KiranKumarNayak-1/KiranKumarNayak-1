@@ -29,18 +29,11 @@ Thermodynamics • Fluid Mechanics • Strength of Materials • Heat Transfer �
 
 💎 Passionate about CAD • Simulation • Design • Automation • Engineering Innovation
 
-
 </td>
 </tr>
 </table>
 
 ---
-
-<div align="center">
-
-
-
-</div>
 
 <p align="center">
 
@@ -55,5 +48,33 @@ Thermodynamics • Fluid Mechanics • Strength of Materials • Heat Transfer �
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=KiranKumarNayak-1&label=PROFILE+VIEWS&color=89CFF0&style=for-the-badge">
+
+</div>
+
+---
+
+<div align="center">
+
+# 🌐 CONNECT WITH ME
+
+<a href="https://www.linkedin.com/in/kiran-kumar-nayak-3219003a5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-89CFF0?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:kirankumarnayak848@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-89CFF0?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/07kiran_kumar_nayak?igsh=MTNldHd3Nzc1YXhteg==" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-89CFF0?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,25:203A43,50:2C5364,75:89CFF0,100:B0E0E6&height=120&section=footer"/>
 
 </div>
