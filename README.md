@@ -29,7 +29,6 @@ Thermodynamics • Fluid Mechanics • Strength of Materials • Heat Transfer �
 
 💎 Passionate about CAD • Simulation • Design • Automation • Engineering Innovation
 
-🏆 Goal: Become a Top Mechanical Engineer
 
 </td>
 </tr>
